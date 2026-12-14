@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&duration=3000&pause=800&color=00F2FE&center=true&vCenter=true&width=650&lines=%3E+Software+Developer;%3E+Building+things+with+purpose;%3E+React+%7C+Next.js+%7C+Node.js+%7C+Spring;%3E+Vibe+coding+at+its+finest+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&duration=3000&pause=800&color=00F2FE&center=true&vCenter=true&width=650&lines=%3E+Software+Developer;%3E+Building+things+with+purpose;%3E+React+%7C+Next.js+%7C+Node.js+%7C+Spring;%3E+Vibe+coding+at+its+finest" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,20 +20,20 @@
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ===================== ABOUT ===================== -->
-## 🧑‍💻 About Me
+## About Me
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="340" alt="Coding" />
 
-I'm a software developer from the **Philippines** 🇵🇭 who loves **building things, especially things with purpose.** For me, code is a tool to solve real problems, make someone's work a little easier, or turn a random idea into something people can actually use.
+I'm a software developer from the **Philippines** who loves **building things, especially things with purpose.** For me, code is a tool to solve real problems, make someone's work a little easier, or turn a random idea into something people can actually use.
 
 I'm all about **vibe coding at its finest**: I get in the zone, put on some music, and let ideas flow into working apps. I mix that creative flow with solid fundamentals across the stack, from slick **React / Next.js** front ends to dependable **Node.js** and **Spring Boot** back ends on top of **MySQL, MariaDB, SQL Server and Firebase**.
 
-> 💡 *If it has a purpose, I want to build it. If it can be better, I want to improve it.*
+> *If it has a purpose, I want to build it. If it can be better, I want to improve it.*
 
 <br clear="right"/>
 
 <!-- ===================== CONNECT ===================== -->
-<h2 align="center">🌐 Connect With Me</h2>
+<h2 align="center">Connect With Me</h2>
 
 <p align="center">
   <a href="https://my-app-eight-indol-88.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Alfred%20Magat-7F00FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -46,19 +46,19 @@ I'm all about **vibe coding at its finest**: I get in the zone, put on some musi
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ===================== TECH STACK ===================== -->
-## 🛠️ Tech Stack
+## Tech Stack
 
-<h3 align="center">💻 Languages</h3>
+<h3 align="center">Languages</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,php,java&perline=6" />
 </p>
 
-<h3 align="center">⚙️ Frameworks & Libraries</h3>
+<h3 align="center">Frameworks & Libraries</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,spring,tailwind,jest&perline=6" />
 </p>
 
-<h3 align="center">🗄️ Databases & Tools</h3>
+<h3 align="center">Databases & Tools</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode&perline=5" />
 </p>
@@ -70,7 +70,7 @@ I'm all about **vibe coding at its finest**: I get in the zone, put on some musi
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- ===================== STATS ===================== -->
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=alfredmagat23&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" height="170" alt="GitHub Stats" />
@@ -85,17 +85,16 @@ I'm all about **vibe coding at its finest**: I get in the zone, put on some musi
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=alfredmagat23&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" alt="Contribution Graph" />
 </p>
 
-<!-- ===================== TROPHIES ===================== -->
-## 🏆 GitHub Trophies
+<!-- ===================== CONTRIBUTIONS ===================== -->
+<h2 align="center">🟦 My Contributions</h2>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=alfredmagat23&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6&title=-Stars,-Issues,-PullRequest,-Reviews" alt="Trophies" />
-  </a>
+  <img src="https://ghchart.rshah.org/2575FC/alfredmagat23" width="100%" alt="Alfred's GitHub contribution calendar" />
 </p>
 
-<!-- ===================== SNAKE ===================== -->
-## 🐍 Contribution Snake
+<!--
+  🐍 CONTRIBUTION SNAKE — remove these comment marks AFTER the "Generate Snake"
+  GitHub Action (.github/workflows/snake.yml) has run successfully once.
 
 <p align="center">
   <picture>
@@ -104,10 +103,13 @@ I'm all about **vibe coding at its finest**: I get in the zone, put on some musi
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/alfredmagat23/alfredmagat23/output/github-snake-dark.svg" />
   </picture>
 </p>
+-->
+
+<br/>
 
 <!-- ===================== QUOTE ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=18&duration=4000&pause=99999&color=00F2FE&center=true&vCenter=true&multiline=true&repeat=false&width=820&height=80&lines=%E2%80%9CEcclesiastes+1%3A18+teaches+that+increasing+wisdom+and+knowledge;brings+greater+sorrow+and+grief.%E2%80%9D" alt="Ecclesiastes 1:18" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=18&duration=3000&pause=500&color=00F2FE&center=true&vCenter=true&multiline=true&repeat=false&width=820&height=100&lines=%E2%80%9CEcclesiastes+1%3A18+teaches+that+increasing+wisdom+and+knowledge;brings+greater+sorrow+and+grief.%E2%80%9D" alt="Ecclesiastes 1:18" />
 </p>
 
 <!-- ===================== FOOTER ===================== -->
