@@ -1,12 +1,14 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Alfred%20Magat&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:2575FC,100:00F2FE&height=220&section=header&animation=twinkling" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Alfred+Magat;Full-Stack+Software+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Spring;Turning+ideas+into+clean+code+%E2%9A%A1" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=52&duration=2500&pause=99999&color=2575FC&center=true&vCenter=true&repeat=false&width=800&height=80&lines=ALFRED+MAGAT" alt="Alfred Magat" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&duration=3000&pause=800&color=00F2FE&center=true&vCenter=true&width=650&lines=%3E+Software+Developer;%3E+Building+things+with+purpose;%3E+React+%7C+Next.js+%7C+Node.js+%7C+Spring;%3E+Vibe+coding+at+its+finest+%E2%9A%A1" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -22,20 +24,19 @@
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="340" alt="Coding" />
 
-- 🔭 Building full-stack web apps with **React, Next.js, Node.js and Spring Boot**
-- 🌱 Currently leveling up in **cloud, testing and system design**
-- 🗄️ Comfortable with **MySQL, MariaDB, SQL Server and Firebase**
-- 🎨 I also design UI in **Figma** and **Photoshop**
-- 🇵🇭 Based in the **Philippines**
-- 📫 Reach me at **[alfredmagat.dev@gmail.com](mailto:alfredmagat.dev@gmail.com)**
-- ⚡ Fun fact: I debug better after coffee ☕
+I'm a software developer from the **Philippines** 🇵🇭 who loves **building things, especially things with purpose.** For me, code is a tool to solve real problems, make someone's work a little easier, or turn a random idea into something people can actually use.
+
+I'm all about **vibe coding at its finest**: I get in the zone, put on some music, and let ideas flow into working apps. I mix that creative flow with solid fundamentals across the stack, from slick **React / Next.js** front ends to dependable **Node.js** and **Spring Boot** back ends on top of **MySQL, MariaDB, SQL Server and Firebase**.
+
+> 💡 *If it has a purpose, I want to build it. If it can be better, I want to improve it.*
 
 <br clear="right"/>
 
 <!-- ===================== CONNECT ===================== -->
-## 🌐 Connect With Me
+<h2 align="center">🌐 Connect With Me</h2>
 
-<p align="left">
+<p align="center">
+  <a href="https://my-app-eight-indol-88.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Alfred%20Magat-7F00FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="mailto:alfredmagat.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/alfred-magat-080bb12a8" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://fb.com/chloexme" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
@@ -59,7 +60,7 @@
 
 <h3 align="center">🗄️ Databases & Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode,ps,figma&perline=7" />
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode&perline=5" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
@@ -106,10 +107,10 @@
 
 <!-- ===================== QUOTE ===================== -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=18&duration=4000&pause=99999&color=00F2FE&center=true&vCenter=true&multiline=true&repeat=false&width=820&height=80&lines=%E2%80%9CEcclesiastes+1%3A18+teaches+that+increasing+wisdom+and+knowledge;brings+greater+sorrow+and+grief.%E2%80%9D" alt="Ecclesiastes 1:18" />
 </p>
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,50:2575FC,100:7F00FF&height=120&section=footer&animation=twinkling" width="100%" />
 </p>
