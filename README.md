@@ -39,8 +39,7 @@ I'm all about **vibe coding at its finest**: I get in the zone, put on some musi
   <a href="https://my-app-eight-indol-88.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Alfred%20Magat-7F00FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="mailto:alfredmagat.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/alfred-magat-080bb12a8" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://fb.com/chloexme" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://instagram.com/aeroooooooooo_" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
